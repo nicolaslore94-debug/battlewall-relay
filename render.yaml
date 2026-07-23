@@ -1,0 +1,11 @@
+# Blueprint Render : deploiement du relais multijoueur BattleWall.
+# ⚠ Le nom du service determine l'URL publique. Le jeu (ws_transport.gd,
+# const PUBLIC_RELAY_URL) pointe sur wss://battlewall-relay-nlr.onrender.com/ws :
+# si le nom change ici, il faut changer la constante et re-exporter le build web.
+services:
+  - type: web
+    name: battlewall-relay-nlr
+    runtime: python
+    plan: free
+    buildCommand: "echo no build"
+    startCommand: "python relay.py"

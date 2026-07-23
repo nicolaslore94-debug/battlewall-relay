@@ -1,0 +1,1 @@
+# Aucune dependance : pur stdlib. Fichier requis pour que Render detecte Python.
